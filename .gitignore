@@ -1,0 +1,19 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+*.csproj.user
+
+# NuGet
+*.nupkg
+.nuget/
+
+# User-specific files
+*.suo
+*.user
