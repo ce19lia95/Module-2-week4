@@ -1,0 +1,15 @@
+C:\Users\salim\OneDrive\Desktop\Module2week4\bin\Debug\net10.0\Module2week4.exe
+C:\Users\salim\OneDrive\Desktop\Module2week4\bin\Debug\net10.0\Module2week4.deps.json
+C:\Users\salim\OneDrive\Desktop\Module2week4\bin\Debug\net10.0\Module2week4.runtimeconfig.json
+C:\Users\salim\OneDrive\Desktop\Module2week4\bin\Debug\net10.0\Module2week4.dll
+C:\Users\salim\OneDrive\Desktop\Module2week4\bin\Debug\net10.0\Module2week4.pdb
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\Module2week4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\Module2week4.AssemblyInfoInputs.cache
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\Module2week4.AssemblyInfo.cs
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\Module2week4.csproj.CoreCompileInputs.cache
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\Module2week4.sourcelink.json
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\Module2week4.dll
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\refint\Module2week4.dll
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\Module2week4.pdb
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\Module2week4.genruntimeconfig.cache
+C:\Users\salim\OneDrive\Desktop\Module2week4\obj\Debug\net10.0\ref\Module2week4.dll
